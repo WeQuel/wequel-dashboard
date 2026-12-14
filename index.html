@@ -177,6 +177,77 @@ h1{font-size:17px;font-weight:600;color:#1a1a1a;margin-bottom:2px;}
 .info-text{font-size:12px;color:#555;line-height:1.6;}
 .info-footer{font-size:11px;color:#999;font-style:italic;line-height:1.5;padding-top:8px;border-top:1px solid #f0f0ee;}
 
+/* ===== TOPPKANDIDATER ===== */
+.tk-card{background:#fff;border:1px solid #e8e8e6;border-radius:12px;overflow:hidden;margin-bottom:2rem;}
+.tk-head{display:flex;align-items:center;justify-content:space-between;padding:13px 16px;border-bottom:1px solid #f0f0ee;flex-wrap:wrap;gap:10px;}
+.tk-title{font-size:14px;font-weight:600;}
+.tk-head-right{display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
+.tk-search{font-size:12px;padding:6px 11px;border:1px solid #e0e0e0;border-radius:8px;width:190px;font-family:inherit;outline:none;}
+.tk-search:focus{border-color:#1a1a1a;}
+.tk-add{font-size:12px;font-weight:600;color:#fff;background:#121882;border:none;border-radius:8px;padding:7px 14px;cursor:pointer;font-family:inherit;}
+.tk-add:hover{background:#0c105e;}
+.tk-add:disabled{opacity:.4;cursor:default;}
+.tk-filters{display:flex;gap:14px;padding:10px 16px;border-bottom:1px solid #f0f0ee;flex-wrap:wrap;align-items:center;}
+.tk-frow{display:flex;gap:5px;flex-wrap:wrap;align-items:center;}
+.tk-flab{font-size:10px;color:#aaa;text-transform:uppercase;letter-spacing:.06em;margin-right:4px;}
+.tk-banner{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:10px 16px;background:#fef3c7;color:#92400e;font-size:12px;border-bottom:1px solid #fde68a;}
+.tk-banner.err{background:#fee2e2;color:#991b1b;border-color:#fecaca;}
+.tk-banner button{font-size:12px;font-weight:600;border:1px solid currentColor;background:#fff;color:inherit;border-radius:8px;padding:5px 12px;cursor:pointer;font-family:inherit;}
+.tk-tbl td.tk-first{min-width:260px;}
+.tk-name{font-weight:600;font-size:13px;white-space:nowrap;}
+.tk-pitch{color:#888;font-size:11px;margin-top:2px;line-height:1.4;}
+.tk-tags{display:flex;flex-direction:column;align-items:flex-start;gap:5px;}
+.tk-nisch{font-size:11px;font-weight:500;border-radius:6px;padding:2px 8px;white-space:nowrap;}
+.tk-n-ls{background:#F6D9E2;color:#9d1d48;}.tk-n-pi{background:#e4e6f5;color:#121882;}
+.tk-lnk{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:7px;border:1px solid #e8e8e6;color:#444;text-decoration:none;font-size:11px;font-weight:700;}
+.tk-lnk:hover{background:#f0f0ee;}
+.tk-lnk.tk-li{color:#0a66c2;}
+.tk-lnk.tk-off{opacity:.25;pointer-events:none;}
+.tk-contact{white-space:nowrap;}
+.tk-cdate{font-weight:600;}
+.tk-cago{font-size:10px;margin-top:2px;}
+.tk-ok .tk-cago{color:#166534;}
+.tk-warn .tk-cdate,.tk-warn .tk-cago{color:#a16207;}
+.tk-old .tk-cdate,.tk-old .tk-cago{color:#991b1b;}
+.tk-tbl tr.tk-row-old td{background:#fef2f2;}
+.tk-tbl tr.tk-row-old:hover td{background:#fde8e8;}
+.tk-acts{display:flex;gap:4px;justify-content:flex-end;white-space:nowrap;}
+.tk-ib{font-size:11px;border:1px solid #e8e8e6;background:#fff;border-radius:7px;padding:4px 8px;cursor:pointer;color:#444;font-family:inherit;}
+.tk-ib:hover{background:#f0f0ee;}
+.tk-ib:disabled{opacity:.4;cursor:default;}
+.tk-ib.tk-touch{color:#166534;border-color:#bbf7d0;}
+.tk-ib.tk-touch:hover{background:#dcfce7;}
+.tk-ib.tk-del:hover{background:#fee2e2;color:#991b1b;border-color:#fecaca;}
+.tk-empty{padding:2.5rem;text-align:center;color:#aaa;font-size:13px;}
+.tk-legend{display:flex;gap:14px;padding:10px 16px;border-top:1px solid #f0f0ee;font-size:10px;color:#888;flex-wrap:wrap;}
+.tk-legend span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;}
+.tk-lg-ok::before{background:#22c55e;}.tk-lg-warn::before{background:#eab308;}.tk-lg-old::before{background:#ef4444;}
+.tk-overlay{position:fixed;inset:0;background:rgba(14,18,48,.35);display:none;align-items:flex-start;justify-content:center;padding:5vh 1rem;z-index:50;overflow-y:auto;}
+.tk-overlay.tk-show{display:flex;}
+.tk-modal{background:#fff;border-radius:14px;width:100%;max-width:560px;box-shadow:0 20px 50px rgba(0,0,0,.18);}
+.tk-mhead{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid #f0f0ee;}
+.tk-mtitle{font-size:15px;font-weight:600;}
+.tk-x{border:none;background:none;font-size:20px;color:#aaa;cursor:pointer;line-height:1;}
+.tk-mbody{padding:18px 20px;display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.tk-fld{display:flex;flex-direction:column;gap:5px;}
+.tk-fld.tk-full{grid-column:1/-1;}
+.tk-fld label{font-size:11px;color:#666;font-weight:500;}
+.tk-fld input,.tk-fld select,.tk-fld textarea{font-size:13px;padding:9px 11px;border:1.5px solid #e0e0e0;border-radius:9px;font-family:inherit;outline:none;background:#fff;color:#1a1a1a;}
+.tk-fld textarea{resize:vertical;min-height:64px;}
+.tk-fld input:focus,.tk-fld select:focus,.tk-fld textarea:focus{border-color:#1a1a1a;}
+.tk-seg{display:flex;gap:6px;}
+.tk-seg button{flex:1;padding:9px 6px;border-radius:9px;border:1.5px solid #e0e0e0;background:#fff;color:#666;cursor:pointer;font-size:12px;font-weight:500;font-family:inherit;}
+.tk-seg button.on{background:#1a1a1a;color:#fff;border-color:#1a1a1a;}
+.tk-errmsg{font-size:11px;color:#991b1b;display:none;}
+.tk-mfoot{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-top:1px solid #f0f0ee;gap:8px;}
+.tk-btn{font-size:12px;font-weight:600;border-radius:8px;padding:8px 16px;cursor:pointer;font-family:inherit;border:1px solid #e0e0e0;background:#fff;color:#444;}
+.tk-btn.tk-primary{background:#121882;color:#fff;border-color:#121882;}
+.tk-btn.tk-danger{color:#991b1b;border-color:#fecaca;}
+.tk-btn.tk-danger:hover{background:#fee2e2;}
+.tk-btn:disabled{opacity:.5;cursor:default;}
+.tk-ctext{font-size:13px;color:#444;padding:18px 20px;line-height:1.6;}
+.tk-msg{font-size:11px;color:#991b1b;}
+@media(max-width:700px){.tk-mbody{grid-template-columns:1fr;}.tk-search{width:100%;}}
 </style>
 </head>
 <body>
@@ -221,6 +292,7 @@ h1{font-size:17px;font-weight:600;color:#1a1a1a;margin-bottom:2px;}
   <button class="nav-btn on" id="nav-dashboard" onclick="showPage('dashboard')">Pågående uppdrag</button>
   <button class="nav-btn" id="nav-kpi" onclick="showPage('kpi')">KPI</button>
   <button class="nav-btn" id="nav-kalkyl" onclick="showPage('kalkyl')">Räknesnurra</button>
+  <button class="nav-btn" id="nav-topp" onclick="showPage('topp')">Toppkandidater</button>
 </div>
 
 <div id="page-dashboard">
@@ -228,6 +300,53 @@ h1{font-size:17px;font-weight:600;color:#1a1a1a;margin-bottom:2px;}
 </div>
 
 <div id="page-kpi" style="display:none;"><div id="kpi-content"></div></div>
+<div id="page-topp" style="display:none;">
+  <div class="tk-card">
+    <div class="tk-head">
+      <span class="tk-title">Toppkandidater</span>
+      <div class="tk-head-right">
+        <input class="tk-search" id="tk-q" type="search" placeholder="Sök namn, nisch, pitch…" oninput="tkRender()">
+        <button class="tk-add" id="tk-addbtn" onclick="tkOpenForm()">+ Lägg till kandidat</button>
+      </div>
+    </div>
+    <div id="tk-banner"></div>
+    <div class="tk-filters"><div class="tk-frow" id="tk-f-nisch"></div><div class="tk-frow" id="tk-f-ansv"></div></div>
+    <div class="stats-row" id="tk-stats"></div>
+    <div class="utbl-wrap"><table class="tk-tbl">
+      <thead><tr>
+        <th>Namn / pitch</th><th>Nisch / kategori</th><th>CV / LinkedIn</th><th>Senast kontakt</th><th>Ansvarig</th><th></th>
+      </tr></thead>
+      <tbody id="tk-rows"></tbody>
+    </table></div>
+    <div class="tk-legend"><span class="tk-lg-ok">Kontakt inom 14 dagar</span><span class="tk-lg-warn">15–25 dagar</span><span class="tk-lg-old">26 dagar eller mer, dags att höra av sig</span></div>
+  </div>
+
+  <div class="tk-overlay" id="tk-ov-form" onclick="if(event.target===this)tkClose()">
+    <div class="tk-modal">
+      <div class="tk-mhead"><span class="tk-mtitle" id="tk-ftitle">Lägg till kandidat</span><button class="tk-x" onclick="tkClose()" aria-label="Stäng">×</button></div>
+      <div class="tk-mbody">
+        <div class="tk-fld tk-full"><label for="tk-i-namn">Namn *</label><input id="tk-i-namn" autocomplete="off"><span class="tk-errmsg" id="tk-e-namn">Namn måste fyllas i</span></div>
+        <div class="tk-fld tk-full"><label>Kategori</label><div class="tk-seg" id="tk-i-kat"><button type="button" data-v="Anställning">Anställning</button><button type="button" data-v="Underkonsult">Underkonsult</button></div></div>
+        <div class="tk-fld tk-full"><label>Nisch</label><div class="tk-seg" id="tk-i-nisch"><button type="button" data-v="Life Science">Life Science</button><button type="button" data-v="Produktion och industrialisering">Produktion och industrialisering</button></div></div>
+        <div class="tk-fld tk-full"><label for="tk-i-ansv">Ansvarig</label><select id="tk-i-ansv"></select></div>
+        <div class="tk-fld tk-full"><label for="tk-i-pitch" style="display:flex;justify-content:space-between;">Kort pitch / summering<span id="tk-pcount" style="color:#aaa;font-weight:400;">0/200</span></label><textarea id="tk-i-pitch" maxlength="200" oninput="tkCount()" placeholder="2–3 meningar: vem kandidaten är, starkaste erfarenhet och tillgänglighet"></textarea></div>
+        <div class="tk-fld"><label for="tk-i-cv">Länk till CV</label><input id="tk-i-cv" type="url" placeholder="https://…"></div>
+        <div class="tk-fld"><label for="tk-i-li">LinkedIn</label><input id="tk-i-li" type="url" placeholder="https://linkedin.com/in/…"></div>
+        <div class="tk-fld"><label for="tk-i-kontakt">Senast kontakt</label><input id="tk-i-kontakt" type="date"></div>
+      </div>
+      <div class="tk-mfoot"><span class="tk-msg" id="tk-fmsg"></span><div style="display:flex;gap:8px;"><button class="tk-btn" onclick="tkClose()">Avbryt</button><button class="tk-btn tk-primary" id="tk-savebtn" onclick="tkSave()">Spara</button></div></div>
+    </div>
+  </div>
+
+  <div class="tk-overlay" id="tk-ov-del" onclick="if(event.target===this)tkClose()">
+    <div class="tk-modal" style="max-width:420px;">
+      <div class="tk-mhead"><span class="tk-mtitle">Ta bort kandidat</span><button class="tk-x" onclick="tkClose()" aria-label="Stäng">×</button></div>
+      <div class="tk-ctext" id="tk-deltext"></div>
+      <div class="tk-mfoot"><span class="tk-msg" id="tk-dmsg"></span><div style="display:flex;gap:8px;"><button class="tk-btn" onclick="tkClose()">Avbryt</button><button class="tk-btn tk-danger" id="tk-delbtn" onclick="tkConfirmDel()">Ta bort</button></div></div>
+    </div>
+  </div>
+</div>
+
 <div id="page-kalkyl" style="display:none;">
 <div class="wrap">
   <div>
@@ -497,11 +616,14 @@ function showPage(p){
   document.getElementById("page-dashboard").style.display=p==="dashboard"?"block":"none";
   document.getElementById("page-kpi").style.display=p==="kpi"?"block":"none";
   document.getElementById("page-kalkyl").style.display=p==="kalkyl"?"block":"none";
+  document.getElementById("page-topp").style.display=p==="topp"?"block":"none";
   document.getElementById("refreshBtn").style.display=(p==="dashboard"||p==="kpi")?"flex":"none";
   document.getElementById("nav-dashboard").classList.toggle("on",p==="dashboard");
   document.getElementById("nav-kpi").classList.toggle("on",p==="kpi");
   document.getElementById("nav-kalkyl").classList.toggle("on",p==="kalkyl");
+  document.getElementById("nav-topp").classList.toggle("on",p==="topp");
   if(p==="kpi")renderKPI();
+  if(p==="topp")tkLoad();
 }
 
 // ─── HELPERS ──────────────────────────────────────────────────
@@ -773,6 +895,201 @@ async function loadData(){
     document.getElementById("dashboard-content").innerHTML=`<div class="err"><strong>Kunde inte hämta data.</strong><br>${e.message}</div>`;
   }
 }
+
+// ─── TOPPKANDIDATER ───────────────────────────────────────────
+// Listan sparas som toppkandidater.json i samma SharePoint-mapp som BM-kalkyl 2026.xlsx.
+// Ingen kandidatdata ligger i denna fil eller i GitHub-repot.
+const TK_FILE="toppkandidater.json";
+const TK_WRITE_SCOPES=["Files.ReadWrite.All"];
+const TK_ANSVARIGA=["Michel","Fredrik","Anmar","Josef"];
+const TK_NISCHER=["Life Science","Produktion och industrialisering"];
+const TK_KATEGORIER=["Anställning","Underkonsult"];
+let tkList=[],tkLoaded=false,tkLoading=false,tkBusy=false,tkCtxCache=null,tkCanWrite=false,tkError="";
+let tkFNisch="Alla",tkFAnsv="Alla",tkEditId=null,tkDelId=null;
+
+const tkEsc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const tkUrl=u=>/^https?:\/\//i.test(String(u||"").trim())?String(u).trim():"";
+const tkIso=d=>{const z=new Date(d.getTime()-d.getTimezoneOffset()*6e4);return z.toISOString().slice(0,10);};
+const tkUid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+function tkAge(d){if(!d)return null;const t=new Date();t.setHours(0,0,0,0);return Math.round((t-new Date(d+"T00:00:00"))/864e5);}
+function tkAgeCls(n){return n===null?"tk-old":n<=14?"tk-ok":n<=25?"tk-warn":"tk-old";}
+function tkAgeTxt(n){if(n===null)return"Ingen kontakt registrerad";if(n<=0)return"Idag";if(n===1)return"Igår";if(n<14)return n+" dagar sedan";if(n<60)return Math.round(n/7)+" veckor sedan";return Math.round(n/30)+" mån sedan";}
+function tkFmt(d){if(!d)return"–";return new Date(d+"T00:00:00").toLocaleDateString("sv-SE",{day:"numeric",month:"short",year:"2-digit"});}
+
+// Hitta mappen där BM-kalkylen ligger (samma uppslag som getSheetData)
+async function tkCtx(){
+  if(tkCtxCache)return tkCtxCache;
+  const headers={"Authorization":"Bearer "+await getToken()};
+  const site=await (await fetch("https://graph.microsoft.com/v1.0/sites/wequel123.sharepoint.com:/sites/WeQuelAB",{headers})).json();
+  if(site.error)throw new Error("Site-fel: "+site.error.message);
+  const drives=await (await fetch(`https://graph.microsoft.com/v1.0/sites/${site.id}/drives`,{headers})).json();
+  if(drives.error)throw new Error("Drive-fel: "+drives.error.message);
+  const drive=drives.value.find(d=>d.name==="Documents"||d.name==="Dokument")||drives.value[0];
+  const item=await (await fetch(`https://graph.microsoft.com/v1.0/drives/${drive.id}/items/1D9071F4-4929-43CA-AB90-6FC4989F1CD5?$select=id,parentReference`,{headers})).json();
+  if(item.error)throw new Error("Fil-fel: "+item.error.message);
+  tkCtxCache={driveId:drive.id,folderId:item.parentReference.id};
+  return tkCtxCache;
+}
+function tkFileUrl(c,suffix){return `https://graph.microsoft.com/v1.0/drives/${c.driveId}/items/${c.folderId}:/${TK_FILE}${suffix||""}`;}
+
+async function tkWriteToken(interactive){
+  const account=msalInstance.getActiveAccount();
+  if(!account)throw new Error("Inte inloggad");
+  if(interactive){const r=await msalInstance.acquireTokenPopup({scopes:TK_WRITE_SCOPES,account});return r.accessToken;}
+  const r=await msalInstance.acquireTokenSilent({scopes:TK_WRITE_SCOPES,account});return r.accessToken;
+}
+
+// Läs listan + eTag (null om filen inte finns ännu)
+async function tkFetch(){
+  const c=await tkCtx();
+  const headers={"Authorization":"Bearer "+await getToken()};
+  const res=await fetch(tkFileUrl(c),{headers,cache:"no-store"});
+  if(res.status===404)return{list:[],etag:null};
+  const meta=await res.json();
+  if(meta.error)throw new Error("Kunde inte läsa listan: "+meta.error.message);
+  const dl=meta["@microsoft.graph.downloadUrl"];
+  const body=await (await fetch(dl,{cache:"no-store"})).text();
+  let parsed={};try{parsed=JSON.parse(body||"{}");}catch(e){throw new Error("Filen "+TK_FILE+" är skadad och kunde inte läsas.");}
+  return{list:Array.isArray(parsed.kandidater)?parsed.kandidater:[],etag:meta.eTag};
+}
+
+// Hämta senaste versionen, gör ändringen, spara. Försöker igen om någon annan sparat samtidigt.
+async function tkMutate(fn){
+  const c=await tkCtx();
+  for(let attempt=0;attempt<3;attempt++){
+    const {list,etag}=await tkFetch();
+    const next=fn(list.map(x=>({...x})));
+    const token=await tkWriteToken(false);
+    const headers={"Authorization":"Bearer "+token,"Content-Type":"application/json"};
+    if(etag)headers["If-Match"]=etag;else headers["If-None-Match"]="*";
+    const payload={version:1,uppdaterad:new Date().toISOString(),uppdateradAv:(msalInstance.getActiveAccount()||{}).name||"",kandidater:next};
+    const res=await fetch(tkFileUrl(c,":/content"),{method:"PUT",headers,body:JSON.stringify(payload,null,2)});
+    if(res.status===412||res.status===409)continue;
+    const out=await res.json().catch(()=>({}));
+    if(!res.ok||out.error)throw new Error("Kunde inte spara: "+((out.error&&out.error.message)||res.status));
+    tkList=next;return;
+  }
+  throw new Error("Listan ändrades av någon annan samtidigt. Försök igen.");
+}
+
+async function tkLoad(){
+  if(tkLoading)return;tkLoading=true;tkError="";
+  if(!tkLoaded)document.getElementById("tk-rows").innerHTML='<tr><td colspan="6"><div class="tk-empty">Laddar toppkandidater…</div></td></tr>';
+  try{
+    const {list}=await tkFetch();tkList=list;tkLoaded=true;
+    try{await tkWriteToken(false);tkCanWrite=true;}catch(e){tkCanWrite=false;}
+  }catch(e){tkError=e.message;}
+  tkLoading=false;tkRender();
+}
+async function tkEnableWrite(){
+  try{await tkWriteToken(true);tkCanWrite=true;tkError="";}
+  catch(e){tkError="Skrivbehörighet kunde inte aktiveras: "+e.message;}
+  tkRender();
+}
+
+function tkRenderBanner(){
+  const b=document.getElementById("tk-banner");
+  if(tkError){b.innerHTML=`<div class="tk-banner err"><span>${tkEsc(tkError)}</span><button onclick="tkLoad()">Försök igen</button></div>`;return;}
+  if(tkLoaded&&!tkCanWrite){b.innerHTML=`<div class="tk-banner"><span>Du kan se listan men inte ändra den ännu. Godkänn att dashboarden får spara i SharePoint.</span><button onclick="tkEnableWrite()">Aktivera redigering</button></div>`;return;}
+  b.innerHTML="";
+}
+
+function tkRender(){
+  tkRenderBanner();
+  const ni=["Alla",...TK_NISCHER],an=["Alla",...TK_ANSVARIGA];
+  document.getElementById("tk-f-nisch").innerHTML='<span class="tk-flab">Nisch</span>'+ni.map((x,i)=>`<button class="filt${x===tkFNisch?" on":""}" onclick="tkFNisch=${i?`TK_NISCHER[${i-1}]`:'"Alla"'};tkRender()">${x}</button>`).join("");
+  document.getElementById("tk-f-ansv").innerHTML='<span class="tk-flab">Ansvarig</span>'+an.map((x,i)=>`<button class="filt${x===tkFAnsv?" on":""}" onclick="tkFAnsv=${i?`TK_ANSVARIGA[${i-1}]`:'"Alla"'};tkRender()">${x}</button>`).join("");
+  const can=tkLoaded&&tkCanWrite&&!tkBusy;
+  document.getElementById("tk-addbtn").disabled=!can;
+  const old=tkList.filter(c=>{const n=tkAge(c.kontakt);return n===null||n>25;}).length;
+  document.getElementById("tk-stats").innerHTML=`
+    <div class="stat-box"><div class="stat-num">${tkLoaded?tkList.length:"–"}</div><div class="stat-lbl">Toppkandidater totalt</div></div>
+    <div class="stat-box"><div class="stat-num" style="color:#9d1d48">${tkLoaded?tkList.filter(c=>c.nisch==="Life Science").length:"–"}</div><div class="stat-lbl">Life Science</div></div>
+    <div class="stat-box"><div class="stat-num" style="color:#121882">${tkLoaded?tkList.filter(c=>c.nisch==="Produktion och industrialisering").length:"–"}</div><div class="stat-lbl">Produktion och industrialisering</div></div>
+    <div class="stat-box"><div class="stat-num" style="color:${old?"#991b1b":"#1a1a1a"}">${tkLoaded?old:"–"}</div><div class="stat-lbl">Ej kontaktade på 26+ dagar</div></div>`;
+  if(!tkLoaded)return;
+  const q=document.getElementById("tk-q").value.trim().toLowerCase();
+  const list=tkList.filter(c=>(tkFNisch==="Alla"||c.nisch===tkFNisch)&&(tkFAnsv==="Alla"||c.ansv===tkFAnsv)&&(!q||[c.namn,c.nisch,c.pitch].join(" ").toLowerCase().includes(q)))
+    .sort((a,b)=>{const x=a.kontakt||"0000",y=b.kontakt||"0000";return x<y?-1:x>y?1:(a.namn||"").localeCompare(b.namn||"","sv");});
+  const tb=document.getElementById("tk-rows");
+  if(!list.length){tb.innerHTML=`<tr><td colspan="6"><div class="tk-empty">${tkList.length?"Inga kandidater matchar filtret.":"Listan är tom. Klicka på “+ Lägg till kandidat”."}</div></td></tr>`;return;}
+  const dis=can?"":" disabled";
+  tb.innerHTML=list.map(c=>{
+    const n=tkAge(c.kontakt),cls=tkAgeCls(n),cv=tkUrl(c.cv),li=tkUrl(c.li),id=tkEsc(c.id),ls=c.nisch==="Life Science";
+    return `<tr class="${cls==="tk-old"?"tk-row-old":""}">
+      <td class="tk-first"><div class="tk-name">${tkEsc(c.namn)}</div>${c.pitch?`<div class="tk-pitch">${tkEsc(c.pitch)}</div>`:""}</td>
+      <td><div class="tk-tags">${c.nisch?`<span class="tk-nisch ${ls?"tk-n-ls":"tk-n-pi"}" title="${tkEsc(c.nisch)}">${ls?"Life Science":"Prod. & industrialisering"}</span>`:""}<span class="typ-badge ${c.kat==="Anställning"?"typ-a":"typ-u"}">${tkEsc(c.kat||"–")}</span></div></td>
+      <td style="white-space:nowrap"><a class="tk-lnk${cv?"":" tk-off"}" href="${tkEsc(cv)}" target="_blank" rel="noopener" title="Öppna CV">CV</a> <a class="tk-lnk tk-li${li?"":" tk-off"}" href="${tkEsc(li)}" target="_blank" rel="noopener" title="Öppna LinkedIn">in</a></td>
+      <td class="tk-contact ${cls}"><div class="tk-cdate">${tkFmt(c.kontakt)}</div><div class="tk-cago">${tkAgeTxt(n)}</div></td>
+      <td><div style="display:flex;align-items:center;gap:6px"><span class="ansv-dot ansv-${tkEsc(c.ansv)}">${tkEsc((c.ansv||"?")[0])}</span><span style="font-size:11px;color:#666">${tkEsc(c.ansv||"–")}</span></div></td>
+      <td><div class="tk-acts">
+        <button class="tk-ib tk-touch"${dis} onclick="tkTouch('${id}')" title="Kontaktad idag: sätter senast kontakt till dagens datum">✓ Idag</button>
+        <button class="tk-ib"${dis} onclick="tkOpenForm('${id}')">Ändra</button>
+        <button class="tk-ib tk-del"${dis} onclick="tkAskDel('${id}')" title="Ta bort" aria-label="Ta bort">✕</button>
+      </div></td></tr>`;}).join("");
+}
+
+function tkSeg(id,v){document.querySelectorAll("#"+id+" button").forEach(b=>b.classList.toggle("on",b.dataset.v===v));}
+function tkSegVal(id){const b=document.querySelector("#"+id+" button.on");return b?b.dataset.v:"";}
+function tkCount(){document.getElementById("tk-pcount").textContent=document.getElementById("tk-i-pitch").value.length+"/200";}
+function tkSetBusy(v){tkBusy=v;["tk-savebtn","tk-delbtn"].forEach(id=>{const e=document.getElementById(id);if(e)e.disabled=v;});tkRender();}
+
+function tkOpenForm(id){
+  tkEditId=id||null;
+  const c=id?tkList.find(x=>x.id===id):{namn:"",kat:TK_KATEGORIER[0],nisch:TK_NISCHER[0],pitch:"",cv:"",li:"",kontakt:tkIso(new Date()),ansv:TK_ANSVARIGA[0]};
+  if(!c)return;
+  document.getElementById("tk-ftitle").textContent=id?"Ändra kandidat":"Lägg till kandidat";
+  document.getElementById("tk-i-namn").value=c.namn||"";
+  tkSeg("tk-i-kat",TK_KATEGORIER.includes(c.kat)?c.kat:TK_KATEGORIER[0]);
+  tkSeg("tk-i-nisch",TK_NISCHER.includes(c.nisch)?c.nisch:TK_NISCHER[0]);
+  const sel=document.getElementById("tk-i-ansv");
+  sel.innerHTML=[...new Set([...TK_ANSVARIGA,c.ansv].filter(Boolean))].map(a=>`<option>${tkEsc(a)}</option>`).join("");sel.value=c.ansv||TK_ANSVARIGA[0];
+  document.getElementById("tk-i-pitch").value=c.pitch||"";tkCount();
+  document.getElementById("tk-i-cv").value=c.cv||"";document.getElementById("tk-i-li").value=c.li||"";
+  document.getElementById("tk-i-kontakt").value=c.kontakt||"";
+  document.getElementById("tk-e-namn").style.display="none";document.getElementById("tk-fmsg").textContent="";
+  document.getElementById("tk-ov-form").classList.add("tk-show");
+  setTimeout(()=>document.getElementById("tk-i-namn").focus(),30);
+}
+async function tkSave(){
+  const v=id=>document.getElementById(id).value.trim();
+  if(!v("tk-i-namn")){document.getElementById("tk-e-namn").style.display="block";return;}
+  const data={namn:v("tk-i-namn"),kat:tkSegVal("tk-i-kat"),nisch:tkSegVal("tk-i-nisch"),pitch:v("tk-i-pitch"),cv:v("tk-i-cv"),li:v("tk-i-li"),kontakt:v("tk-i-kontakt"),ansv:v("tk-i-ansv")};
+  const editId=tkEditId;
+  tkSetBusy(true);document.getElementById("tk-fmsg").textContent="";
+  try{
+    await tkMutate(list=>{
+      if(editId){const c=list.find(x=>x.id===editId);if(!c)throw new Error("Kandidaten har tagits bort av någon annan.");Object.assign(c,data);return list;}
+      list.push({id:tkUid(),...data});return list;
+    });
+    tkSetBusy(false);tkClose();return;
+  }catch(e){document.getElementById("tk-fmsg").textContent=e.message;}
+  tkSetBusy(false);
+}
+async function tkTouch(id){
+  tkSetBusy(true);
+  try{await tkMutate(list=>{const c=list.find(x=>x.id===id);if(c)c.kontakt=tkIso(new Date());return list;});}
+  catch(e){tkError=e.message;}
+  tkSetBusy(false);
+}
+function tkAskDel(id){
+  const c=tkList.find(x=>x.id===id);if(!c)return;tkDelId=id;
+  document.getElementById("tk-deltext").innerHTML=`Vill du ta bort <strong>${tkEsc(c.namn)}</strong> från toppkandidaterna? Det går inte att ångra.`;
+  document.getElementById("tk-dmsg").textContent="";
+  document.getElementById("tk-ov-del").classList.add("tk-show");
+}
+async function tkConfirmDel(){
+  const id=tkDelId;tkSetBusy(true);
+  try{await tkMutate(list=>list.filter(x=>x.id!==id));tkSetBusy(false);tkClose();return;}
+  catch(e){document.getElementById("tk-dmsg").textContent=e.message;}
+  tkSetBusy(false);
+}
+function tkClose(){if(tkBusy)return;document.querySelectorAll(".tk-overlay").forEach(o=>o.classList.remove("tk-show"));}
+document.addEventListener("keydown",e=>{
+  if(e.key==="Escape")tkClose();
+  if(e.key==="Enter"&&document.getElementById("tk-ov-form").classList.contains("tk-show")&&e.target.tagName!=="TEXTAREA"&&!tkBusy){e.preventDefault();tkSave();}
+});
+["tk-i-kat","tk-i-nisch"].forEach(id=>document.querySelectorAll("#"+id+" button").forEach(b=>b.addEventListener("click",()=>tkSeg(id,b.dataset.v))));
 
 // ─── RÄKNESNURRA ──────────────────────────────────────────────
 // ─── RÄKNESNURRA ──────────────────────────────────────────────
